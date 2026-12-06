@@ -16,7 +16,7 @@ class ProviderTile extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     final p = provider;
-    final open = () => push(context, ProviderProfileScreen(providerId: p.id));
+    void open() => push(context, ProviderProfileScreen(providerId: p.id));
     final availability = Row(mainAxisSize: MainAxisSize.min, children: [
       Icon(Icons.circle, size: 9, color: p.available ? AppColors.success : AppColors.textMuted),
       const SizedBox(width: 4),
