@@ -98,7 +98,7 @@ class _ProviderListScreenState extends State<ProviderListScreen> {
             child: Column(crossAxisAlignment: CrossAxisAlignment.stretch, children: [
               const Text('Filters', style: TextStyle(fontSize: 20, fontWeight: FontWeight.w800)),
               const SizedBox(height: 16),
-                DropdownButtonFormField<int?>(
+              DropdownButtonFormField<int?>(
                 key: ValueKey('category-$_categoryId'),
                 initialValue: _categoryId,
                 decoration: const InputDecoration(labelText: 'Service category', prefixIcon: Icon(Icons.category_outlined)),
@@ -110,7 +110,7 @@ class _ProviderListScreenState extends State<ProviderListScreen> {
               ),
               const SizedBox(height: 14),
               AppTextField(controller: _location, label: 'Location (city / area)', icon: Icons.location_on_outlined),
-                DropdownButtonFormField<String?>(
+              DropdownButtonFormField<String?>(
                 key: ValueKey('experience-$_experience'),
                 initialValue: _experience,
                 decoration: const InputDecoration(labelText: 'Experience', prefixIcon: Icon(Icons.workspace_premium_outlined)),
