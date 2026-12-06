@@ -147,7 +147,7 @@ class _PaymentAccountFormScreenState extends State<PaymentAccountFormScreen> {
         key: _form,
         child: ListView(padding: const EdgeInsets.all(16), children: [
           DropdownButtonFormField<String>(
-            value: _method,
+            initialValue: _method,
             decoration: const InputDecoration(labelText: 'Payment method', prefixIcon: Icon(Icons.account_balance_wallet_outlined)),
             items: _methods.map((m) => DropdownMenuItem(value: m, child: Text(m == 'BankTransfer' ? 'Bank Transfer' : m))).toList(),
             onChanged: (v) => setState(() => _method = v!),
