@@ -25,3 +25,4 @@ backend/.env
 backend/node_modules/
 backend/uploads/
 backend/firebase-service-account.json
+.DS_Store
