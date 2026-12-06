@@ -246,7 +246,7 @@ class _ProviderRegistrationScreenState extends State<ProviderRegistrationScreen>
       key: _k3,
       child: Column(crossAxisAlignment: CrossAxisAlignment.stretch, children: [
         DropdownButtonFormField<int>(
-          value: _categoryId,
+          initialValue: _categoryId,
           isExpanded: true,
           decoration: const InputDecoration(labelText: 'Service category', prefixIcon: Icon(Icons.category_outlined)),
           items: _categories.map((c) => DropdownMenuItem(value: c.id, child: Text(c.name))).toList(),
