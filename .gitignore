@@ -1,0 +1,27 @@
+# Flutter / Dart
+.dart_tool/
+.packages
+.pub-cache/
+.pub/
+build/
+.flutter-plugins
+.flutter-plugins-dependencies
+*.iml
+.idea/
+
+# Android generated / local
+android/local.properties
+android/.gradle/
+android/app/debug
+android/app/release
+android/key.properties
+*.jks
+*.keystore
+android/app/google-services.json
+
+# Secrets — never commit
+run_config.json
+backend/.env
+backend/node_modules/
+backend/uploads/
+backend/firebase-service-account.json
