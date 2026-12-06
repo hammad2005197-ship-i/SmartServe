@@ -1,0 +1,4 @@
+{
+    "appService.defaultWebAppToDeploy": "/subscriptions/1229a18b-c687-4da9-a598-f4d934683baa/resourceGroups/SmartServe-RG/providers/Microsoft.Web/sites/smartserve-api",
+    "appService.deploySubpath": "backend"
+}
