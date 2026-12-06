@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 1024 1024">
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#2878D0"/>
+      <stop offset="1" stop-color="#142B4A"/>
+    </linearGradient>
+  </defs>
+  <rect x="0" y="0" width="1024" height="1024" rx="230" fill="url(#g)"/>
+  <!-- house -->
+  <path d="M512 210 L812 470 L740 470 L740 790 L284 790 L284 470 L212 470 Z" fill="#FFFFFF" stroke="#FFFFFF" stroke-width="24" stroke-linejoin="round"/>
+  <!-- check -->
+  <path d="M400 600 L485 685 L640 530" fill="none" stroke="#2878D0" stroke-width="64" stroke-linecap="round" stroke-linejoin="round"/>
+  <!-- chimney -->
+  <rect x="640" y="250" width="70" height="140" rx="10" fill="#FFFFFF"/>
+</svg>
