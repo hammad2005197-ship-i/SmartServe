@@ -246,7 +246,7 @@ class _ProviderRegistrationScreenState extends State<ProviderRegistrationScreen>
       key: _k3,
       child: Column(crossAxisAlignment: CrossAxisAlignment.stretch, children: [
         DropdownButtonFormField<int>(
-          value: _categoryId,
+          initialValue: _categoryId,
           isExpanded: true,
           decoration: const InputDecoration(labelText: 'Service category', prefixIcon: Icon(Icons.category_outlined)),
           items: _categories.map((c) => DropdownMenuItem(value: c.id, child: Text(c.name))).toList(),
@@ -265,7 +265,7 @@ class _ProviderRegistrationScreenState extends State<ProviderRegistrationScreen>
           ),
         const SizedBox(height: 14),
         DropdownButtonFormField<String>(
-          value: _experience,
+          initialValue: _experience,
           decoration: const InputDecoration(labelText: 'Years of experience', prefixIcon: Icon(Icons.workspace_premium_outlined)),
           items: experienceOptions.map((e) => DropdownMenuItem(value: e, child: Text(e))).toList(),
           onChanged: (v) => setState(() => _experience = v),

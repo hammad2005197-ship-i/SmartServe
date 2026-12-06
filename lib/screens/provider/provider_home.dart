@@ -146,7 +146,7 @@ class _DashboardState extends State<_Dashboard> {
               AppCard(
                 padding: const EdgeInsets.symmetric(horizontal: 8),
                 child: SwitchListTile(
-                  activeColor: AppColors.teal,
+                  activeThumbColor: AppColors.teal,
                   title: const Text('Available for new orders', style: TextStyle(fontWeight: FontWeight.w600)),
                   subtitle: Text(p['isAvailable'] == true ? 'Customers can book you now' : 'You are hidden from "available now" searches'),
                   value: p['isAvailable'] == true,
