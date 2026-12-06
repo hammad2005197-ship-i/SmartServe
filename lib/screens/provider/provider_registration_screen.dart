@@ -265,7 +265,7 @@ class _ProviderRegistrationScreenState extends State<ProviderRegistrationScreen>
           ),
         const SizedBox(height: 14),
         DropdownButtonFormField<String>(
-          value: _experience,
+          initialValue: _experience,
           decoration: const InputDecoration(labelText: 'Years of experience', prefixIcon: Icon(Icons.workspace_premium_outlined)),
           items: experienceOptions.map((e) => DropdownMenuItem(value: e, child: Text(e))).toList(),
           onChanged: (v) => setState(() => _experience = v),
