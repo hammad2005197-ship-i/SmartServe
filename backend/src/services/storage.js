@@ -10,7 +10,9 @@ const path = require('path');
 const crypto = require('crypto');
 const config = require('../config');
 
-const LOCAL_ROOT = path.join(__dirname, '..', '..', 'uploads');
+// Vercel's disk is read-only except /tmp (and /tmp is wiped often): use Azure Blob Storage there.
+const LOCAL_ROOT = process.env.UPLOAD_DIR
+  || (process.env.VERCEL ? path.join('/tmp', 'uploads') : path.join(__dirname, '..', '..', 'uploads'));
 const ALLOWED = { 'image/jpeg': 'jpg', 'image/png': 'png', 'image/webp': 'webp', 'image/heic': 'heic' };
 const FOLDERS = ['avatars', 'docs', 'orders', 'chat', 'receipts', 'complaints', 'qr'];
 
